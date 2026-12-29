@@ -1,0 +1,15 @@
+###### Class android.media.MediaCasException$InsufficientResourceException (android.media.MediaCasException$InsufficientResourceException)
+.class public final synthetic Landroid/media/MediaCasException$InsufficientResourceException;
+.super Landroid/media/MediaCasException;
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Ljava/lang/NoClassDefFoundError;
+
+    invoke-direct {v0}, Ljava/lang/NoClassDefFoundError;-><init>()V
+
+    throw v0
+.end method
